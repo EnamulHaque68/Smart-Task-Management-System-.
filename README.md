@@ -1,5 +1,5 @@
 &#x20;\<p align="center">
-&#x20; \<img src="docs/images/bright1.png" alt="Bright Mind Ltd - TaskFlow Smart Task and Project Management System" width="100%" />
+&#x20; \<img src="docs/images/bright1.png" alt="Bright Mind Ltd - TaskFlow" width="100%" />
 \</p>
 
 \<h1 align="center">Bright Mind Ltd — TaskFlow\</h1>
@@ -8,22 +8,11 @@
 &#x20; \<strong>Smart Task & Project Management System\</strong>
 \</p>
 
-\<p align="center">
-&#x20; A Modern Full-Stack Platform for Project Planning, Task Management, Team Collaboration, and Productivity Analytics.
-\</p>
+\<p align="center">   A Modern Full-Stack Platform for Project Planning, Task Management, Team Collaboration, and Productivity Analytics. \</p>
 
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/Build-Passing-brightgreen?style=for-the-badge](https://img.shields.io/badge/Build-Passing-brightgreen?style=for-the-badge)" />
-&#x20; \<img src="[https://img.shields.io/badge/Tests-39%20Passed-success?style=for-the-badge](https://img.shields.io/badge/Tests-39%20Passed-success?style=for-the-badge)" />
-&#x20; \<img src="[https://img.shields.io/badge/React-18-61DAFB?style=for-the-badge&logo=react&logoColor=black](https://img.shields.io/badge/React-18-61DAFB?style=for-the-badge\&logo=react\&logoColor=black)" />
-&#x20; \<img src="[https://img.shields.io/badge/Node.js-24-339933?style=for-the-badge&logo=nodedotjs&logoColor=white](https://img.shields.io/badge/Node.js-24-339933?style=for-the-badge\&logo=nodedotjs\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/PostgreSQL-18-4169E1?style=for-the-badge&logo=postgresql&logoColor=white](https://img.shields.io/badge/PostgreSQL-18-4169E1?style=for-the-badge\&logo=postgresql\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/License-MIT-purple?style=for-the-badge](https://img.shields.io/badge/License-MIT-purple?style=for-the-badge)" />
-\</p>
+\<p align="center">   \<img src="[https://img.shields.io/badge/Integration_Tests-39%20Passed-success?style=for-the-badge](https://img.shields.io/badge/Integration_Tests-39%20Passed-success?style=for-the-badge)" />   \<img src="[https://img.shields.io/badge/Frontend-React%2018-61DAFB?style=for-the-badge&logo=react&logoColor=black](https://img.shields.io/badge/Frontend-React%2018-61DAFB?style=for-the-badge\&logo=react\&logoColor=black)" />   \<img src="[https://img.shields.io/badge/Backend-Node.js%20%2B%20Express-339933?style=for-the-badge&logo=nodedotjs&logoColor=white](https://img.shields.io/badge/Backend-Node.js%20%2B%20Express-339933?style=for-the-badge\&logo=nodedotjs\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Database-PostgreSQL%2018-4169E1?style=for-the-badge&logo=postgresql&logoColor=white](https://img.shields.io/badge/Database-PostgreSQL%2018-4169E1?style=for-the-badge\&logo=postgresql\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Build-Vite%206-646CFF?style=for-the-badge&logo=vite&logoColor=white](https://img.shields.io/badge/Build-Vite%206-646CFF?style=for-the-badge\&logo=vite\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/License-MIT-purple?style=for-the-badge](https://img.shields.io/badge/License-MIT-purple?style=for-the-badge)" /> \</p>
 
-\<p align="center">
-&#x20; \<strong>Plan Smarter • Manage Better • Achieve More\</strong>
-\</p>
+\<p align="center">   \<strong>Plan Smarter • Manage Better • Achieve More\</strong> \</p>
 
 ---
 
@@ -36,13 +25,14 @@
 - [Project Structure](#-project-structure)
 - [Prerequisites](#-prerequisites)
 - [Installation and Setup](#-installation-and-setup)
-- [Database Setup](#-database-setup)
+- [Database Configuration](#-database-configuration)
 - [Running the Application](#-running-the-application)
-- [Application Walkthrough](#-application-walkthrough)
-- [API Reference](#-api-reference)
-- [Environment Configuration](#-environment-configuration)
+- [Application Modules](#-application-modules)
+- [API Documentation](#-api-documentation)
+- [Environment Variables](#-environment-variables)
 - [Testing and Verification](#-testing-and-verification)
 - [Deployment](#-deployment)
+- [Security Considerations](#-security-considerations)
 - [Known Limitations](#-known-limitations)
 - [Troubleshooting](#-troubleshooting)
 - [Future Improvements](#-future-improvements)
@@ -52,21 +42,23 @@
 
 ## 🎯 Project Overview
 
-**Bright Mind Ltd — Smart Task & Project Management System**, internally known as **TaskFlow**, is a modern full-stack web application designed to simplify project planning, task tracking, team collaboration, and productivity management.
+**Bright Mind Ltd — Smart Task & Project Management System**, internally known as **TaskFlow**, is a modern full-stack web application designed to simplify project planning, task management, team collaboration, and productivity monitoring.
 
-The platform provides an integrated workspace where users can organize projects, assign tasks, monitor progress, track deadlines, and analyze project performance through a centralized dashboard.
+The application provides a centralized workspace where users can create and manage projects, organize tasks, assign responsibilities, monitor deadlines, and track project performance.
 
-Built with React 18, Vite, Node.js, Express.js, and PostgreSQL 18, TaskFlow combines a responsive frontend with a modular REST API and relational database architecture.
+TaskFlow combines a React 18 frontend, a modular Node.js and Express REST API, and a PostgreSQL relational database.
 
 ### Project Objectives
 
 - Centralize project and task management.
-- Improve team collaboration and accountability.
-- Track project progress and task completion.
+- Improve team productivity and collaboration.
+- Organize tasks through an interactive Kanban board.
+- Monitor project progress and completion.
 - Identify overdue tasks and project risks.
-- Provide meaningful productivity analytics.
-- Maintain secure authentication and authorization.
-- Deliver a clean, responsive, and user-friendly interface.
+- Provide database-driven dashboard analytics.
+- Implement JWT-based authentication.
+- Maintain user-specific project and task access.
+- Deliver a modern and responsive user interface.
 
 ---
 
@@ -74,19 +66,21 @@ Built with React 18, Vite, Node.js, Express.js, and PostgreSQL 18, TaskFlow comb
 
 ### 1. Authentication and User Management
 
-- Modern split-screen authentication interface.
+- Modern split-screen login and registration interface.
 - User registration and login.
 - JWT-based stateless authentication.
-- Secure password hashing using `bcryptjs`.
+- Password hashing using `bcryptjs`.
 - Protected frontend routes.
 - Backend authentication middleware.
 - User profile management.
-- Team member listing and assignment.
-- Role information associated with user accounts.
+- Profile preference management.
+- Password change functionality.
+- Team member directory.
+- Task assignment using authenticated user information.
 
-### 2. Interactive TaskFlow Dashboard
+### 2. Interactive Dashboard
 
-The dashboard provides a centralized overview of project and task activities.
+The dashboard provides an overview of project and task activities using database-driven metrics.
 
 **Dashboard Metrics:**
 
@@ -95,30 +89,32 @@ The dashboard provides a centralized overview of project and task activities.
 - Completed Tasks
 - Overdue Tasks
 
-**Dashboard Analytics:**
+**Dashboard Capabilities:**
 
 - Project progress breakdown.
 - Task status summaries.
-- Priority-based task distribution.
+- Overdue task indicators.
 - Recent projects.
-- Urgent and overdue task lists.
-- Database-driven productivity metrics.
+- Urgent task overview.
+- Productivity analytics.
 
 ### 3. Project Management
 
-Complete project lifecycle management with CRUD operations.
+Complete project CRUD functionality.
 
-**Project Capabilities:**
+**Project Operations:**
 
-- Create new projects.
-- View project details.
+- Create projects.
+- Retrieve project lists.
+- View individual project details.
 - Update project information.
 - Delete projects.
-- Search projects by multiple attributes.
-- Filter projects by status and priority.
-- Calculate project completion percentage.
-- Track total and completed tasks.
-- Enforce server-side project ownership authorization.
+- Search projects.
+- Filter projects by status.
+- Filter projects by priority.
+- Sort projects using supported query parameters.
+- Calculate task completion percentages.
+- Track project ownership.
 
 **Project Statuses:**
 
@@ -135,67 +131,75 @@ Complete project lifecycle management with CRUD operations.
 - Medium
 - High
 
-### 4. Kanban Task Board and Sprint Tracking
+### 4. Kanban Task Management
 
-An interactive three-column Kanban board for managing task workflows.
+An interactive three-column Kanban board for visual task management.
 
-**Kanban Columns:**
+\<box-placeholder />
+
+**Kanban Workflow:**
 
 | Column      | Purpose                         |
 | ----------- | ------------------------------- |
 | TODO        | Tasks waiting to start          |
 | IN PROGRESS | Tasks currently being worked on |
-| COMPLETE    | Finished tasks                  |
+| COMPLETE    | Completed tasks                 |
 
-**Task Management Capabilities:**
+**Task Management Features:**
 
-- Create, view, update, and delete tasks.
+- Create, read, update, and delete tasks.
 - Advance task status using Start, Done, and Reopen actions.
-- Display task counts by status.
-- Track task dependencies.
-- Maintain sub-task checklist progress.
-- Assign tasks to team members.
-- Search team members through an assignee selector.
-- Display color-coded avatars.
-- Switch between Kanban Board and Table/List views.
-- Filter tasks by project, status, priority, assignee, and search keyword.
+- Display task counts.
+- Task dependency indicators.
+- Sub-task checklist tracking.
+- Searchable team member selector.
+- Color-coded team avatars.
+- Kanban and Table/List view switching.
+- Task filtering by project.
+- Task filtering by status and priority.
+- Task filtering by assignee.
+- Keyword-based task search.
 
-### 5. Task Validation and Error Handling
+### 5. Team Collaboration
 
-- Client-side input validation.
-- Server-side validation using `express-validator`.
-- Centralized validation error formatting.
-- Accessible error alerts.
-- Field-level validation messages.
-- Loading indicators and skeleton states.
-- Helpful empty states.
-- Retry mechanisms for failed requests.
-- Consistent API error responses.
-
-### 6. Team Collaboration
-
-- Team member directory.
+- Team member listing.
 - Task assignment.
-- User-specific project access.
-- Team member identification.
+- User profile information.
 - Internal messaging interface.
+- Message history.
+- Message creation.
+- Support for message attachment metadata.
 
-### 7. Calendar and Productivity Tools
+### 6. Calendar and Productivity Tools
 
-- Calendar-based task and project overview.
-- Analytics dashboard.
-- Reports interface.
-- Productivity monitoring.
-- User settings and preferences.
-- Support interface.
+The frontend includes dedicated pages for:
+
+- Calendar View
+- Analytics
+- Reports
+- Team Members
+- Messages
+- Settings
+- Support
+
+### 7. Validation and Error Handling
+
+- Client-side form validation.
+- Server-side validation using `express-validator`.
+- Centralized validation middleware.
+- Standardized API error responses.
+- Field-level validation messages.
+- Loading states.
+- Empty states.
+- Retry mechanisms.
+- Centralized Express error handling.
+- HTTP request logging through Morgan.
 
 ---
 
 ## 🏛 System Architecture
 
-TaskFlow follows a modular three-tier architecture.
-
-The frontend communicates with the Express REST API, while the backend handles authentication, validation, business logic, and database operations.
+TaskFlow follows a modular three-tier application architecture.
 
 ### Architecture Diagram
 
@@ -204,90 +208,104 @@ flowchart TD
 
     subgraph Frontend["Frontend - React 18 + Vite"]
         UI["React Application"]
-        AuthUI["Authentication"]
+        Auth["Authentication"]
         Dashboard["Dashboard & Analytics"]
-        ProjectsUI["Project Management"]
-        TasksUI["Kanban & Task Management"]
-        TeamUI["Team & Messages"]
-        OtherUI["Calendar, Reports & Settings"]
+        Projects["Project Management"]
+        Tasks["Kanban & Task Management"]
+        Team["Team & Messages"]
+        Other["Calendar, Reports & Settings"]
 
-        UI --> AuthUI
+        UI --> Auth
         UI --> Dashboard
-        UI --> ProjectsUI
-        UI --> TasksUI
-        UI --> TeamUI
-        UI --> OtherUI
+        UI --> Projects
+        UI --> Tasks
+        UI --> Team
+        UI --> Other
     end
 
-    subgraph Backend["Backend - Node.js + Express"]
+    subgraph Backend["Backend - Node.js + Express.js"]
         API["Express REST API"]
-        Routes["API Routes"]
-        Middleware["Authentication & Validation Middleware"]
+        Routes["Route Layer"]
+        AuthMiddleware["JWT Authentication"]
+        Validation["Validation Middleware"]
         Controllers["Controllers"]
         Services["Business Logic Services"]
+
         API --> Routes
-        Routes --> Middleware
-        Middleware --> Controllers
+        Routes --> AuthMiddleware
+        AuthMiddleware --> Validation
+        Validation --> Controllers
         Controllers --> Services
     end
 
     subgraph Database["PostgreSQL 18"]
         DB[("bright_mind_db")]
         Users["Users"]
-        Projects["Projects"]
-        Tasks["Tasks"]
-        Messages["Messages"]
+        ProjectTable["Projects"]
+        TaskTable["Tasks"]
+        MessageTable["Messages"]
 
         DB --> Users
-        DB --> Projects
-        DB --> Tasks
-        DB --> Messages
+        DB --> ProjectTable
+        DB --> TaskTable
+        DB --> MessageTable
     end
 
-    Frontend -->|"HTTP / REST API"| API
+    Frontend -->|"HTTP / REST"| API
     Services -->|"node-postgres / pg"| DB
 ```
 
 ### Request Processing Workflow
 
-1. A user interacts with the React frontend.
-2. The frontend sends an HTTP request to the Express API.
-3. Express routes direct the request to the appropriate controller.
-4. Authentication middleware validates protected requests.
-5. Validation middleware checks incoming data.
-6. Controllers invoke the relevant business logic services.
-7. Services execute database queries through the PostgreSQL connection pool.
-8. PostgreSQL returns the requested data.
-9. The backend sends a structured JSON response.
-10. React updates the user interface.
+1. The user interacts with the React frontend.
+2. The frontend sends an HTTP request to the backend.
+3. Express routes direct the request to the appropriate endpoint.
+4. JWT middleware validates protected requests.
+5. Validation middleware checks incoming request data where configured.
+6. Controllers process the request.
+7. Services execute application business logic.
+8. PostgreSQL processes database queries through the `pg` connection pool.
+9. The backend returns a JSON response.
+10. React updates the interface.
+
+### Backend Architecture Layers
+
+| Layer                  | Responsibility                                |
+| ---------------------- | --------------------------------------------- |
+| Routes                 | API endpoint definitions                      |
+| Middleware             | Authentication, validation and error handling |
+| Controllers            | HTTP request and response handling            |
+| Services               | Application business logic                    |
+| Database Configuration | PostgreSQL connection and query execution     |
+| Migrations             | Database schema creation and updates          |
+| Seeds                  | Initial demonstration data                    |
 
 ---
 
 ## 🛠 Technology Stack
 
-| Layer             | Technology           | Purpose                           |
-| ----------------- | -------------------- | --------------------------------- |
-| Frontend          | React 18             | Component-based UI                |
-| Build Tool        | Vite                 | Development and production builds |
-| Routing           | React Router DOM v6  | Client-side navigation            |
-| Icons             | Lucide React         | Interface icons                   |
-| Styling           | Vanilla CSS          | Custom design system              |
-| Backend           | Node.js              | JavaScript runtime                |
-| API Framework     | Express.js 4         | REST API                          |
-| Database          | PostgreSQL 18        | Relational data storage           |
-| Database Driver   | node-postgres (`pg`) | Database connectivity             |
-| Authentication    | JSON Web Token       | Stateless authentication          |
-| Password Security | bcryptjs             | Password hashing                  |
-| Validation        | express-validator    | Request validation                |
-| Security Headers  | Helmet               | HTTP security headers             |
-| Cross-Origin      | CORS                 | Cross-origin request handling     |
-| Logging           | Morgan               | HTTP request logging              |
-| Configuration     | dotenv               | Environment configuration         |
-| Testing           | Node.js Test Runner  | Automated integration tests       |
-| Version Control   | Git                  | Source control                    |
-| Frontend Hosting  | Vercel               | Static frontend deployment        |
-| Backend Hosting   | Render               | Node.js deployment                |
-| Database Hosting  | Render PostgreSQL    | Managed database                  |
+| Category             | Technology          | Version / Purpose            |
+| -------------------- | ------------------- | ---------------------------- |
+| Frontend             | React               | 18.3.1                       |
+| Build Tool           | Vite                | 6.0.7                        |
+| Programming Language | JavaScript          | ES Modules                   |
+| Routing              | React Router DOM    | 7.x                          |
+| Icons                | Lucide React        | UI icons                     |
+| Styling              | Vanilla CSS         | Custom design system         |
+| Backend              | Node.js             | v24.22.0 in test environment |
+| API Framework        | Express.js          | 4.21.2                       |
+| Database             | PostgreSQL          | 18                           |
+| Database Driver      | pg                  | 8.x                          |
+| Authentication       | jsonwebtoken        | JWT                          |
+| Password Security    | bcryptjs            | Password hashing             |
+| Validation           | express-validator   | Request validation           |
+| Security Headers     | Helmet              | HTTP security headers        |
+| CORS                 | cors                | Cross-origin handling        |
+| Logging              | Morgan              | HTTP request logging         |
+| Configuration        | dotenv              | Environment variables        |
+| Testing              | Node.js Test Runner | Integration testing          |
+| Hosting              | Render              | Backend and PostgreSQL       |
+| Hosting              | Vercel              | Frontend                     |
 
 ---
 
@@ -313,6 +331,7 @@ Smart Task & Project Management System/
 │   │   ├── context/
 │   │   ├── hooks/
 │   │   ├── layouts/
+│   │   │
 │   │   ├── pages/
 │   │   │   ├── Analytics.jsx
 │   │   │   ├── CalendarView.jsx
@@ -332,9 +351,11 @@ Smart Task & Project Management System/
 │   │   └── index.css
 │   │
 │   ├── .env.production
+│   ├── index.html
 │   ├── package.json
-│   ├── vite.config.js
-│   └── vercel.json
+│   ├── package-lock.json
+│   ├── vercel.json
+│   └── vite.config.js
 │
 ├── server/
 │   ├── migrations/
@@ -364,8 +385,25 @@ Smart Task & Project Management System/
 │   │   │   └── taskController.js
 │   │   │
 │   │   ├── middleware/
+│   │   │   ├── authMiddleware.js
+│   │   │   ├── errorMiddleware.js
+│   │   │   └── validateMiddleware.js
+│   │   │
 │   │   ├── routes/
+│   │   │   ├── authRoutes.js
+│   │   │   ├── dashboardRoutes.js
+│   │   │   ├── healthRoutes.js
+│   │   │   ├── messageRoutes.js
+│   │   │   ├── projectRoutes.js
+│   │   │   └── taskRoutes.js
+│   │   │
 │   │   ├── services/
+│   │   │   ├── authService.js
+│   │   │   ├── dashboardService.js
+│   │   │   ├── messageService.js
+│   │   │   ├── projectService.js
+│   │   │   └── taskService.js
+│   │   │
 │   │   ├── app.js
 │   │   └── server.js
 │   │
@@ -373,7 +411,8 @@ Smart Task & Project Management System/
 │   │   └── phase9_integration_test.js
 │   │
 │   ├── .env.example
-│   └── package.json
+│   ├── package.json
+│   └── package-lock.json
 │
 ├── docs/
 │   ├── api-documentation.md
@@ -384,9 +423,10 @@ Smart Task & Project Management System/
 │   └── task-tests.http
 │
 ├── .gitignore
+├── AI-USAGE-REPORT.md
 ├── DEPLOYMENT.md
-├── render.yaml
 ├── package.json
+├── render.yaml
 └── README.md
 ```
 
@@ -394,15 +434,15 @@ Smart Task & Project Management System/
 
 ## 📋 Prerequisites
 
-Install the following software before starting the project.
+Install the following software before running the project.
 
-| Software   | Minimum Version         | Recommended  | Verification                |
-| ---------- | ----------------------- | ------------ | --------------------------- |
-| Node.js    | 18+                     | 24.x         | `node -v`                   |
-| npm        | Bundled with Node.js    | 10+          | `npm -v`                    |
-| PostgreSQL | 15+                     | 18.x         | `psql --version`            |
-| Git        | Any recent version      | Latest       | `git --version`             |
-| PowerShell | Windows PowerShell 5.1+ | PowerShell 7 | `$PSVersionTable.PSVersion` |
+| Software   | Minimum Version         | Tested / Recommended              |
+| ---------- | ----------------------- | --------------------------------- |
+| Node.js    | 18+                     | 24.22.0                           |
+| npm        | Compatible with Node.js | Bundled npm                       |
+| PostgreSQL | 15+                     | 18                                |
+| Git        | Recent version          | Latest                            |
+| PowerShell | 5.1+                    | Windows PowerShell / PowerShell 7 |
 
 Download:
 
@@ -423,49 +463,49 @@ git clone <YOUR_GITHUB_REPOSITORY_URL>
 cd "Smart Task & Project Management System"
 ```
 
-If you already downloaded the ZIP file, extract it and open the project root directory.
+If you already have the project ZIP, extract it and open the extracted project folder.
 
 ### Step 2: Configure Backend Environment
 
-Navigate to the backend:
+Navigate to the server directory:
 
 ```powershell
 cd server
 ```
 
-Create your local environment file:
+Create a local environment file:
 
 ```powershell
 Copy-Item .env.example .env
 ```
 
-Open `server/.env` and configure your PostgreSQL credentials.
+Open `server/.env` and configure your local PostgreSQL credentials.
 
-**Environment Configuration:**
+**Example Configuration:**
 
 ```env
 PORT=5000
 NODE_ENV=development
 CLIENT_URL=http://localhost:5173
 
-# PostgreSQL Database
+# PostgreSQL Configuration
 DB_HOST=localhost
 DB_PORT=5432
 DB_USER=postgres
-DB_PASSWORD="YOUR_POSTGRES_PASSWORD"
+DB_PASSWORD=YOUR_POSTGRES_PASSWORD
 DB_NAME=bright_mind_db
 
-# JWT Authentication
-JWT_SECRET=REPLACE_WITH_A_LONG_RANDOM_SECRET
+# JWT Configuration
+JWT_SECRET=REPLACE_WITH_A_STRONG_RANDOM_SECRET
 JWT_EXPIRES_IN=7d
 ```
 
 **Important:**
 
-- Replace the database password with your actual PostgreSQL password.
-- Generate a strong, random JWT secret.
-- Never commit `.env` files or production credentials to GitHub.
-- Keep `.env.example` as a credentials-free configuration template.
+- Use your actual PostgreSQL password.
+- Replace the example JWT secret with a strong random value.
+- Do not expose real credentials in source control.
+- Keep `.env.example` free of real secrets.
 
 ### Step 3: Install Backend Dependencies
 
@@ -477,7 +517,7 @@ npm.cmd install
 
 ### Step 4: Install Frontend Dependencies
 
-Open another terminal or return to the project root:
+Open another terminal at the project root:
 
 ```powershell
 cd client
@@ -491,11 +531,11 @@ npm.cmd install
 
 ---
 
-## 🗄️ Database Setup
+## 🗄️ Database Configuration
 
-TaskFlow uses PostgreSQL 18 with the `pg` connection pool.
+TaskFlow uses PostgreSQL with the `pg` connection pool.
 
-### Step 1: Create PostgreSQL Database
+### Step 1: Create the Database
 
 Open pgAdmin or PostgreSQL terminal.
 
@@ -505,9 +545,9 @@ Execute:
 CREATE DATABASE bright_mind_db;
 ```
 
-### Step 2: Verify Database Configuration
+### Step 2: Verify Database Connection Settings
 
-Check the following values in `server/.env`:
+Check `server/.env`:
 
 ```env
 DB_HOST=localhost
@@ -517,37 +557,52 @@ DB_PASSWORD=YOUR_POSTGRES_PASSWORD
 DB_NAME=bright_mind_db
 ```
 
-### Step 3: Initialize Database Schema
+### Step 3: Initialize Database
 
-The backend includes an automatic database initialization service.
+The backend contains an automatic initialization service in:
 
-When the backend starts:
+`server/src/config/initDb.js`
 
-- It checks the PostgreSQL connection.
-- It checks whether the required tables exist.
-- It executes the existing SQL migrations when the schema is missing.
-- It seeds initial demo data when initializing a new database.
-- It verifies the database structure.
+When the backend starts, it:
 
-You can also run the migration runner manually.
+1. Checks the PostgreSQL connection.
+2. Checks whether the `users` table exists.
+3. Runs the five configured SQL migration files when the table is missing.
+4. Seeds initial data after a fresh schema initialization.
+5. Ensures certain profile and preference columns exist for an existing database.
+6. Checks whether demo records need to be initialized.
+
+### Manual Migration
+
+You can also run migrations manually.
 
 From the `server` directory:
+
+```powershell
+npm.cmd run migrate
+```
+
+Or:
 
 ```powershell
 node migrations/run-migrations.js
 ```
 
-### Step 4: Seed Sample Data
+### Manual Seeding
 
-For manual sample-data seeding:
+To execute the sample seed script:
+
+```powershell
+npm.cmd run seed
+```
+
+Or:
 
 ```powershell
 node seeds/run-seeds.js
 ```
 
-The project includes sample users, projects, and tasks.
-
-**Note:** Avoid repeatedly running seed scripts against an existing database unless you have checked their behavior and current records.
+**Important:** Run the seed script only when appropriate. Review existing records before executing it against a database that already contains application data.
 
 ### Database Tables
 
@@ -556,35 +611,35 @@ The migration files define the following primary tables:
 | Table      | Purpose                               |
 | ---------- | ------------------------------------- |
 | `users`    | User accounts and profile information |
-| `projects` | Project details and ownership         |
-| `tasks`    | Task records and assignments          |
-| `messages` | Internal messaging records            |
+| `projects` | Project information and ownership     |
+| `tasks`    | Tasks, assignments, and task details  |
+| `messages` | Internal messages                     |
 
-Additional indexes, constraints, foreign keys, and profile fields are defined in the SQL migration files.
+The migration files also define associated constraints, indexes, relationships, and additional fields.
 
 ---
 
 ## 💻 Running the Application
 
-TaskFlow runs as two independent development services.
+TaskFlow runs as two separate development services.
 
-### Option A: Start Backend Server
+### Option A: Run Backend
 
 Open Terminal 1:
 
 ```powershell
 cd server
 
+npm.cmd run dev
+```
+
+Alternatively:
+
+```powershell
 npm.cmd start
 ```
 
-Or:
-
-```powershell
-node src/server.js
-```
-
-\<badge color="success">Backend\</badge>
+Backend API:
 
 ```text
 http://localhost:5000
@@ -596,7 +651,7 @@ Health Check:
 http://localhost:5000/api/health
 ```
 
-### Option B: Start Frontend Application
+### Option B: Run Frontend
 
 Open Terminal 2:
 
@@ -606,23 +661,15 @@ cd client
 npm.cmd run dev
 ```
 
-Or:
-
-```powershell
-node node_modules/vite/bin/vite.js
-```
-
-\<badge color="success">Frontend\</badge>
+Frontend:
 
 ```text
 http://localhost:5173
 ```
 
-### Option C: Start Both Services from Project Root
+### Option C: Run from the Project Root
 
-The root `package.json` provides convenience scripts.
-
-Open two separate terminals in the project root.
+The root `package.json` includes convenience scripts.
 
 Terminal 1:
 
@@ -636,96 +683,111 @@ Terminal 2:
 npm.cmd run client
 ```
 
+These scripts start the backend and frontend independently.
+
 ### Application URLs
 
-| Service          | URL                                |
+| Component        | URL                                |
 | ---------------- | ---------------------------------- |
-| Frontend         | `http://localhost:5173`            |
-| Backend API      | `http://localhost:5000`            |
+| React Frontend   | `http://localhost:5173`            |
+| Express Backend  | `http://localhost:5000`            |
 | API Health Check | `http://localhost:5000/api/health` |
 
 ---
 
-## 🎮 Application Walkthrough
+## 🎮 Application Modules
 
 ### 1. Authentication
 
-The application opens with a modern split-screen login experience.
+The application provides a split-screen login and registration interface.
+
+Users can:
 
 - Register a new account.
-- Log in using email and password.
-- Use the demo credentials for local evaluation.
-- Access protected application pages after authentication.
+- Log in with email and password.
+- Access protected pages.
+- View their profile.
+- Update profile information.
+- Change their password.
 
 ### 2. Dashboard
 
-The dashboard provides a summary of:
+The dashboard provides an overview of:
 
-- Total and active projects.
-- Task completion status.
+- Active projects.
+- Tasks in progress.
+- Completed tasks.
 - Overdue tasks.
 - Project progress.
-- Recent project activities.
+- Recent projects.
 
 ### 3. Projects
 
-Users can:
+The Projects module provides:
 
-- Create projects.
-- Edit project information.
-- Delete their own projects.
-- Search and filter projects.
-- Monitor project completion.
+- Project creation.
+- Project editing.
+- Project deletion.
+- Project searching.
+- Status filtering.
+- Priority filtering.
+- Project progress monitoring.
 
-### 4. Tasks and Kanban
+### 4. Tasks
 
-Users can:
+The Tasks module provides:
 
-- Create tasks.
-- Assign team members.
-- Change task status.
-- Track dependencies.
-- Manage sub-task checklists.
-- Filter and search tasks.
-- Switch between Kanban and List views.
-
-### 5. Team and Collaboration
-
-The application provides:
-
-- Team member listing.
+- Kanban board.
+- Table/List view.
+- Task creation.
+- Task editing.
+- Task deletion.
+- Task status changes.
 - Task assignment.
-- Internal messaging interface.
-- Team-related information.
+- Task dependency indicators.
+- Sub-task checklist progress.
 
-### 6. Calendar, Analytics and Reports
+### 5. Team Members
 
-Additional application pages provide calendar views, analytics, reporting, settings, and support interfaces.
+The Team Members module displays user information used for collaboration and task assignment.
 
----
+### 6. Messages
 
-## 🔐 Demo Credentials
+The Messages module provides a shared messaging interface backed by the messages API.
 
-The project includes a sample account for local demonstration.
+### 7. Calendar and Analytics
 
-| Account      | Email                 | Password      |
-| ------------ | --------------------- | ------------- |
-| Admin / Lead | `demo@brightmind.com` | `password123` |
-
-Sample team email addresses included in the original seed data:
-
-- `sarah.wilson@brightmind.com`
-- `mike.fisher@brightmind.com`
-- `john.doe@brightmind.com`
-- `tanvir@brightmind.com`
-
-**Security Notice:** These credentials are intended for local demonstration only. Do not use default demo passwords in a production environment.
+Additional frontend modules provide calendar, analytics, reporting, settings, and support interfaces.
 
 ---
 
-## 📡 API Reference
+## 🔐 Demo Account
 
-TaskFlow provides a RESTful API for authentication, project management, task management, and dashboard analytics.
+The seed data includes demonstration accounts.
+
+**Admin / Lead:**
+
+```text
+Email: demo@brightmind.com
+Password: password123
+```
+
+Additional sample team accounts:
+
+```text
+sarah.wilson@brightmind.com
+mike.fisher@brightmind.com
+john.doe@brightmind.com
+tanvir@brightmind.com
+```
+
+**Security Notice:** These are demonstration credentials. Change or remove default accounts before production deployment.
+
+---
+
+## 📡 API Documentation
+
+TaskFlow exposes RESTful endpoints through the Express backend.
 
 **Base URL:**
 
@@ -733,60 +795,67 @@ TaskFlow provides a RESTful API for authentication, project management, task man
 http://localhost:5000/api
 ```
 
-**Authentication Scheme:**
+**Authentication Header:**
 
 ```http
 Authorization: Bearer <JWT_TOKEN>
 ```
 
-### 1. System Health
+### 1. Health API
 
 | Method | Endpoint  | Authentication | Description                          |
 | ------ | --------- | -------------- | ------------------------------------ |
-| GET    | `/health` | No             | Checks API and database connectivity |
+| GET    | `/health` | Public         | Checks API and database connectivity |
 
-### 2. Authentication and Users
+### 2. Authentication APIs
 
-| Method | Endpoint         | Authentication | Description                  |
-| ------ | ---------------- | -------------- | ---------------------------- |
-| POST   | `/auth/register` | No             | Register a new account       |
-| POST   | `/auth/login`    | No             | Authenticate and receive JWT |
-| GET    | `/auth/me`       | Yes            | Retrieve authenticated user  |
-| GET    | `/auth/users`    | Yes            | Retrieve team members        |
+| Method | Endpoint                | Authentication | Description                                 |
+| ------ | ----------------------- | -------------- | ------------------------------------------- |
+| POST   | `/auth/register`        | Public         | Register a user                             |
+| POST   | `/auth/login`           | Public         | Authenticate a user                         |
+| POST   | `/auth/reset-password`  | Public         | Reset password using email and new password |
+| GET    | `/auth/me`              | Protected      | Retrieve current user                       |
+| GET    | `/auth/users`           | Protected      | Retrieve team members                       |
+| PUT    | `/auth/profile`         | Protected      | Update user profile                         |
+| PUT    | `/auth/change-password` | Protected      | Change current password                     |
 
-### 3. Dashboard
+**Note:** The current reset-password implementation does not use an email verification token. It must not be treated as a secure production password recovery workflow.
+
+### 3. Dashboard APIs
 
 | Method | Endpoint     | Authentication | Description                  |
 | ------ | ------------ | -------------- | ---------------------------- |
-| GET    | `/dashboard` | Yes            | Retrieve dashboard analytics |
+| GET    | `/dashboard` | Protected      | Retrieve dashboard analytics |
 
-### 4. Project Management
+### 4. Project APIs
 
 | Method | Endpoint        | Authentication | Description              |
 | ------ | --------------- | -------------- | ------------------------ |
-| GET    | `/projects`     | Yes            | Retrieve projects        |
-| POST   | `/projects`     | Yes            | Create project           |
-| GET    | `/projects/:id` | Yes            | Retrieve project details |
-| PUT    | `/projects/:id` | Yes            | Update project           |
-| DELETE | `/projects/:id` | Yes            | Delete project           |
+| GET    | `/projects`     | Protected      | Retrieve projects        |
+| POST   | `/projects`     | Protected      | Create project           |
+| GET    | `/projects/:id` | Protected      | Retrieve project details |
+| PUT    | `/projects/:id` | Protected      | Update project           |
+| DELETE | `/projects/:id` | Protected      | Delete project           |
 
 **Supported Project Filters:**
 
 - `status`
 - `priority`
 - `search`
+- `sortBy`
+- `order`
 
-### 5. Task Management
+### 5. Task APIs
 
 | Method | Endpoint     | Authentication | Description           |
 | ------ | ------------ | -------------- | --------------------- |
-| GET    | `/tasks`     | Yes            | Retrieve tasks        |
-| POST   | `/tasks`     | Yes            | Create task           |
-| GET    | `/tasks/:id` | Yes            | Retrieve task details |
-| PUT    | `/tasks/:id` | Yes            | Update task           |
-| DELETE | `/tasks/:id` | Yes            | Delete task           |
+| GET    | `/tasks`     | Protected      | Retrieve tasks        |
+| POST   | `/tasks`     | Protected      | Create task           |
+| GET    | `/tasks/:id` | Protected      | Retrieve task details |
+| PUT    | `/tasks/:id` | Protected      | Update task           |
+| DELETE | `/tasks/:id` | Protected      | Delete task           |
 
-**Supported Task Query Parameters:**
+**Supported Task Filters:**
 
 - `projectId`
 - `status`
@@ -794,41 +863,55 @@ Authorization: Bearer <JWT_TOKEN>
 - `assigneeId`
 - `search`
 
-### API Documentation
+### 6. Messaging APIs
 
-For detailed request bodies, validation rules, response examples, and error handling, see:
+| Method | Endpoint    | Authentication | Description       |
+| ------ | ----------- | -------------- | ----------------- |
+| GET    | `/messages` | Protected      | Retrieve messages |
+| POST   | `/messages` | Protected      | Send a message    |
+
+The GET endpoint supports a `limit` query parameter.
+
+### Detailed API Documentation
+
+For request payloads, response structures, validation rules, and API examples, see:
 
 [`docs/api-documentation.md`](docs/api-documentation.md)
 
-The repository also contains HTTP request collections for testing authentication, dashboard, project, and task APIs.
+The repository also includes HTTP request files:
+
+- `docs/auth-tests.http`
+- `docs/dashboard-tests.http`
+- `docs/project-tests.http`
+- `docs/task-tests.http`
 
 ---
 
-## ⚙️ Environment Configuration
+## ⚙️ Environment Variables
 
-### Backend Environment Variables
+### Backend Configuration
 
 Location:
 
 `server/.env`
 
-| Variable         | Description                               | Example                 |
-| ---------------- | ----------------------------------------- | ----------------------- |
-| `PORT`           | Backend server port                       | `5000`                  |
-| `NODE_ENV`       | Runtime environment                       | `development`           |
-| `CLIENT_URL`     | Frontend origin                           | `http://localhost:5173` |
-| `DB_HOST`        | PostgreSQL host                           | `localhost`             |
-| `DB_PORT`        | PostgreSQL port                           | `5432`                  |
-| `DB_USER`        | Database username                         | `postgres`              |
-| `DB_PASSWORD`    | Database password                         | Local password          |
-| `DB_NAME`        | Database name                             | `bright_mind_db`        |
-| `DATABASE_URL`   | Optional cloud database connection string | Provider URL            |
-| `JWT_SECRET`     | Token signing secret                      | Strong random secret    |
-| `JWT_EXPIRES_IN` | Token expiration                          | `7d`                    |
+| Variable         | Description                      | Example                 |
+| ---------------- | -------------------------------- | ----------------------- |
+| `PORT`           | Backend port                     | `5000`                  |
+| `NODE_ENV`       | Runtime environment              | `development`           |
+| `CLIENT_URL`     | Frontend origin                  | `http://localhost:5173` |
+| `DB_HOST`        | PostgreSQL host                  | `localhost`             |
+| `DB_PORT`        | PostgreSQL port                  | `5432`                  |
+| `DB_USER`        | Database username                | `postgres`              |
+| `DB_PASSWORD`    | Database password                | Local password          |
+| `DB_NAME`        | Database name                    | `bright_mind_db`        |
+| `DATABASE_URL`   | Optional database connection URL | Provider URL            |
+| `JWT_SECRET`     | JWT signing secret               | Strong random secret    |
+| `JWT_EXPIRES_IN` | Token expiration                 | `7d`                    |
 
-The application supports either individual PostgreSQL connection variables or a `DATABASE_URL` connection string.
+The database configuration supports either individual PostgreSQL connection settings or a `DATABASE_URL`.
 
-### Frontend Environment
+### Frontend Configuration
 
 Location:
 
@@ -837,16 +920,28 @@ Location:
 Example:
 
 ```env
-VITE_API_URL=https://your-backend-domain.com
+VITE_API_URL=https://your-backend-domain.onrender.com
 ```
 
-The repository currently contains a production API URL configuration. Replace it with your own backend URL when deploying another environment.
+The frontend API client automatically appends `/api` to the configured backend origin.
+
+Therefore, configure the backend URL without adding `/api`.
+
+### Local Development Proxy
+
+The Vite configuration proxies `/api` requests to:
+
+```text
+http://localhost:5000
+```
+
+When `VITE_API_URL` is not configured for local development, the frontend uses the Vite proxy.
 
 ---
 
 ## 🧪 Testing and Verification
 
-TaskFlow includes an automated integration test suite covering authentication, authorization, project operations, task operations, database health, and validation.
+TaskFlow includes an automated integration test suite covering authentication, authorization, validation, projects, tasks, filtering, and database health.
 
 ### Run Integration Tests
 
@@ -866,29 +961,31 @@ node test/phase9_integration_test.js
 
 ### Test Coverage
 
-| Test Category          | Coverage                                       |
-| ---------------------- | ---------------------------------------------- |
-| Registration and Login | Account creation and authentication            |
-| Password Validation    | Password and duplicate email validation        |
-| JWT Security           | Missing and malformed token handling           |
-| Project CRUD           | Create, read, update operations                |
-| Task CRUD              | Create, read, update operations                |
-| Status Validation      | Project and task status validation             |
-| Priority Validation    | Priority validation                            |
-| Task Filtering         | Project, status, priority, and keyword filters |
-| Dashboard              | Overdue calculation and database consistency   |
-| Authorization          | Cross-user data isolation                      |
-| ID Validation          | Invalid and missing records                    |
-| Health Check           | API and database connectivity                  |
-| Error Handling         | Unknown endpoint responses                     |
+| Test Category       | Verification                          |
+| ------------------- | ------------------------------------- |
+| Registration        | User account creation                 |
+| Login               | Email and password authentication     |
+| Password Validation | Invalid password handling             |
+| Duplicate Email     | Duplicate registration prevention     |
+| JWT Security        | Missing and malformed token handling  |
+| Project CRUD        | Project create, read, update, delete  |
+| Task CRUD           | Task create, read, update, delete     |
+| Status Validation   | Invalid status handling               |
+| Priority Validation | Invalid priority handling             |
+| Task Filtering      | Project, status, priority and keyword |
+| Dashboard           | Overdue task calculations             |
+| Authorization       | Cross-user project and task isolation |
+| ID Validation       | Invalid and missing records           |
+| Database Health     | PostgreSQL connection                 |
+| Error Handling      | Unknown endpoint response             |
 
-### Reported Integration Test Results
+### Reported Test Results
 
-\<badge color="success">39 Passed / 0 Failed\</badge>
+\<badge color="success">39 Passed · 0 Failed\</badge>
 
 ```text
 ===============================================================
-       BRIGHT MIND TASKFLOW - TEST EXECUTION SUMMARY
+       BRIGHT MIND TASKFLOW - INTEGRATION TEST SUMMARY
 ===============================================================
 
                  Total Tests : 39
@@ -910,36 +1007,41 @@ cd client
 npm.cmd run build
 ```
 
-The optimized production files are generated in:
+The optimized production bundle is generated inside:
 
 ```text
 client/dist/
 ```
 
-### Production Build Verification
+### Reported Production Build Results
 
-The project's recorded build report includes:
+The project test report records:
 
-- 1,977 transformed modules.
-- Optimized CSS and JavaScript assets.
+- 1,977 modules transformed.
 - Successful Vite production build.
-- No reported JSX syntax or broken import errors.
+- CSS and JavaScript assets generated.
+- Build completed in approximately 4.11 seconds.
+- No reported build errors.
 
-See [`docs/phase9-test-report.md`](docs/phase9-test-report.md) for the detailed test report.
+For detailed verification, see:
+
+[`docs/phase9-test-report.md`](docs/phase9-test-report.md)
+
+**Note:** The results above are recorded project test results, not a claim that tests have been rerun during this README revision.
 
 ---
 
 ## 🚀 Deployment
 
-TaskFlow includes deployment configuration for a cloud-hosted frontend and backend.
+The project includes configuration for deploying the backend and database through Render and the frontend through Vercel.
 
 ### Deployment Architecture
 
-| Component | Hosting Platform | Service            |
-| --------- | ---------------- | ------------------ |
-| Frontend  | Vercel           | React + Vite       |
-| Backend   | Render           | Node.js + Express  |
-| Database  | Render           | Managed PostgreSQL |
+| Component | Platform          | Technology        |
+| --------- | ----------------- | ----------------- |
+| Frontend  | Vercel            | React + Vite      |
+| Backend   | Render            | Node.js + Express |
+| Database  | Render PostgreSQL | PostgreSQL        |
 
 ### Step 1: Push Project to GitHub
 
@@ -951,20 +1053,31 @@ git commit -m "Prepare TaskFlow for deployment"
 git push origin main
 ```
 
-### Step 2: Create PostgreSQL Database on Render
+### Step 2: Create PostgreSQL Database
 
 1. Open [Render Dashboard](https://dashboard.render.com/).
 2. Select **New → PostgreSQL**.
-3. Set the database name to `taskflow-db`.
-4. Set the database name to `bright_mind_db`.
+3. Configure the database name:
+
+```text
+taskflow-db
+```
+
+Database name:
+
+```text
+bright_mind_db
+```
+
+4. Select the appropriate plan.
 5. Create the database.
-6. Copy the connection string for backend configuration.
+6. Copy the connection string.
 
 ### Step 3: Deploy Backend
 
 1. Select **New → Web Service**.
 2. Connect your GitHub repository.
-3. Configure:
+3. Configure the following:
 
 | Setting        | Value                |
 | -------------- | -------------------- |
@@ -973,43 +1086,92 @@ git push origin main
 | Build Command  | `npm install`        |
 | Start Command  | `node src/server.js` |
 
-Configure environment variables:
+Configure these environment variables:
 
 ```env
 NODE_ENV=production
 PORT=5000
-DATABASE_URL=YOUR_RENDER_POSTGRESQL_URL
+DATABASE_URL=YOUR_RENDER_DATABASE_URL
 JWT_SECRET=YOUR_STRONG_RANDOM_SECRET
 JWT_EXPIRES_IN=7d
+CLIENT_URL=https://your-frontend-domain.vercel.app
 ```
 
-The backend includes database initialization logic that can automatically initialize missing schema and seed initial records when the database is empty.
+The repository includes a `render.yaml` deployment configuration.
 
-### Step 4: Deploy Frontend on Vercel
+### Step 4: Deploy Frontend
 
 1. Open [Vercel](https://vercel.com/).
 2. Import your GitHub repository.
-3. Select `client` as the Root Directory.
+3. Set the Root Directory to `client`.
 4. Select Vite as the framework.
-5. Configure the environment variable:
+5. Configure:
 
 ```env
 VITE_API_URL=https://your-backend-domain.onrender.com
 ```
 
-6. Deploy the frontend.
+6. Deploy the application.
 
 ### Step 5: Verify Deployment
 
-Check the backend:
+Backend health check:
 
 ```text
 https://your-backend-domain.onrender.com/api/health
 ```
 
-Then open the Vercel frontend URL and verify login, dashboard, projects, and task functionality.
+Frontend:
 
-**Deployment Documentation:** See [`DEPLOYMENT.md`](DEPLOYMENT.md) and [`render.yaml`](render.yaml) for the repository's deployment configuration.
+```text
+https://your-frontend-domain.vercel.app
+```
+
+Verify the following:
+
+- Login and registration.
+- Dashboard loading.
+- Project creation and editing.
+- Task creation and status updates.
+- Team member listing.
+- Messaging functionality.
+- Database connectivity.
+
+### Deployment Documentation
+
+For the repository-specific deployment configuration, see:
+
+- [`DEPLOYMENT.md`](DEPLOYMENT.md)
+- [`render.yaml`](render.yaml)
+
+---
+
+## 🔒 Security Considerations
+
+TaskFlow includes several application security mechanisms:
+
+- Password hashing using `bcryptjs`.
+- JWT-based authentication.
+- Protected API routes.
+- Server-side request validation.
+- Parameterized PostgreSQL queries.
+- Helmet security headers.
+- Centralized error handling.
+- User-specific project and task authorization.
+
+### Production Security Requirements
+
+The current source code also has several areas that should be improved before production:
+
+1. **JWT Secret:** The authentication code contains a hardcoded fallback secret. Remove the fallback and require a securely configured environment variable.
+2. **CORS:** The current Express CORS callback permits origins beyond the configured allowlist. Replace it with strict origin validation.
+3. **Password Reset:** The public reset-password endpoint changes a password using an email address and new password without a verified recovery token. Implement a secure, time-limited email verification workflow.
+4. **Demo Accounts:** Change or remove default demonstration credentials.
+5. **Environment Files:** Ensure real `.env` files and credentials are never committed or distributed.
+6. **Rate Limiting:** Add rate limiting to authentication and password-related endpoints.
+7. **HTTPS:** Require HTTPS for production frontend and backend communication.
+
+**Important:** JWT authentication and user-specific authorization are implemented, but a complete role-based authorization policy should be separately verified and enforced before describing the application as a fully role-based access-control system.
 
 ---
 
@@ -1021,17 +1183,23 @@ The following limitations are documented in the current project.
 
 The Google sign-in button is simulated for the assignment demonstration.
 
-Production Google authentication requires Google Cloud Console OAuth client configuration and actual OAuth integration.
+A real Google authentication workflow requires Google Cloud Console OAuth credentials and backend/frontend OAuth integration.
 
-### 2. Password Reset
+### 2. Password Recovery
 
-Email-based password reset functionality using SMTP/Nodemailer is not enabled in the current project.
+A reset-password API endpoint exists, but it does not implement a verified email recovery workflow.
+
+SMTP/Nodemailer integration and secure reset-token verification are not implemented in the current flow.
 
 ### 3. Automated Browser Testing
 
-Playwright browser-driver downloads were restricted in the original offline sandbox environment.
+Playwright headless browser-driver downloads were restricted in the original offline sandbox environment.
 
-Manual verification was performed using Chrome/Edge, and the backend integration test suite was executed separately.
+Manual frontend verification was documented separately from the automated backend integration tests.
+
+### 4. Production Hardening
+
+Additional security improvements, monitoring, rate limiting, and deployment validation are required before using the application in a production business environment.
 
 ---
 
@@ -1039,21 +1207,22 @@ Manual verification was performed using Chrome/Edge, and the backend integration
 
 ### 1. npm.ps1 Cannot Be Loaded
 
-**Problem:** PowerShell blocks npm scripts due to its execution policy.
+**Problem:** PowerShell blocks npm scripts because of its execution policy.
 
 **Solution:**
 
-Use the Windows command wrapper:
+Use:
 
 ```powershell
 npm.cmd install
+
 npm.cmd run dev
 ```
 
-For backend tests:
+For backend:
 
 ```powershell
-npm.cmd test
+npm.cmd run start
 ```
 
 ### 2. PostgreSQL Connection Failed
@@ -1061,12 +1230,12 @@ npm.cmd test
 Check:
 
 - PostgreSQL service is running.
-- Database name is correct.
+- Host and port are correct.
+- Database exists.
 - Username and password are correct.
-- PostgreSQL port is correct.
-- `server/.env` contains the correct settings.
+- Backend `.env` values are correct.
 
-Test the database connection:
+Test the connection:
 
 ```powershell
 psql -U postgres -h localhost -p 5432
@@ -1074,37 +1243,43 @@ psql -U postgres -h localhost -p 5432
 
 ### 3. Database Does Not Exist
 
-Create it manually:
+Create the database:
 
 ```sql
 CREATE DATABASE bright_mind_db;
 ```
 
-Then start the backend or run the migration command.
+Then run the migrations:
+
+```powershell
+cd server
+
+npm.cmd run migrate
+```
 
 ### 4. Backend API Is Not Responding
 
-Check whether port 5000 is available:
+Check whether port 5000 is occupied:
 
 ```powershell
 netstat -ano | findstr :5000
 ```
 
-Check the backend terminal for database connection errors.
+Check the backend terminal for startup and database errors.
 
 ### 5. Frontend Cannot Connect to Backend
 
 Verify:
 
 - Backend is running.
-- API base URL is correct.
-- `CLIENT_URL` matches the frontend origin.
-- CORS configuration permits the frontend origin.
-- Frontend environment configuration points to the correct API.
+- Frontend API configuration is correct.
+- `VITE_API_URL` does not contain an extra `/api`.
+- Vite proxy is configured correctly for local development.
+- Backend CORS configuration allows the frontend origin.
 
 ### 6. Vite Build Fails
 
-Reinstall frontend dependencies:
+Reinstall dependencies:
 
 ```powershell
 cd client
@@ -1114,29 +1289,43 @@ npm.cmd install
 npm.cmd run build
 ```
 
+### 7. Integration Tests Fail
+
+Make sure PostgreSQL is running and the backend test environment can connect to the database.
+
+Then run:
+
+```powershell
+cd server
+
+npm.cmd test
+```
+
 ---
 
 ## 🔮 Future Improvements
 
-Potential future enhancements:
+Potential future enhancements include:
 
-- Real Google OAuth authentication.
-- Email-based password recovery.
-- Advanced role and permission management.
+- Real Google OAuth integration.
+- Secure email-based password recovery.
+- Advanced role-based access control.
 - Real-time team notifications.
-- Enhanced collaboration tools.
+- Enhanced collaboration features.
 - Advanced project reporting.
-- Improved analytics and productivity insights.
-- Additional automated browser testing.
-- Production monitoring and audit logging.
+- More comprehensive analytics.
+- Automated browser testing.
+- Audit logs and activity history.
+- Production monitoring and observability.
+- Improved deployment automation.
 
 ---
 
 ## 📄 License
 
-This project is licensed under the **MIT License**.
+The project declares the MIT License in its package metadata.
 
-See the [`LICENSE`](LICENSE) file for details.
+To complete the repository licensing documentation, add a standard MIT `LICENSE` file at the project root.
 
 ---
 
@@ -1144,7 +1333,7 @@ See the [`LICENSE`](LICENSE) file for details.
 
 **Bright Mind Ltd — TaskFlow**
 
-A modern task and project management platform built to improve productivity, transparency, and team collaboration.
+A modern full-stack task and project management platform built to improve productivity, transparency, and team collaboration.
 
 \<p align="center">   \<strong>Built with ❤️ for smarter project management.\</strong> \</p>
 
