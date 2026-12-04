@@ -1,20 +1,33 @@
-&#x20;\<p align="center">
-&#x20; \<img src="docs/images/bright1.png" alt="Bright Mind Ltd - TaskFlow" width="100%" />
-\</p>
+<p align="center">
+  <img src="docs/images/taskflow-banner.png"
+       alt="Bright Mind Ltd - TaskFlow"
+       width="100%" />
+</p>
 
-\<h1 align="center">Bright Mind Ltd — TaskFlow\</h1>
+<h1 align="center">Bright Mind Ltd — TaskFlow</h1>
 
-\<p align="center">
-&#x20; \<strong>Smart Task & Project Management System\</strong>
-\</p>
+<p align="center">
+  <strong>Smart Task & Project Management System</strong>
+</p>
 
-\<p align="center">   A Modern Full-Stack Platform for Project Planning, Task Management, Team Collaboration, and Productivity Analytics. \</p>
+<p align="center">
+  A Modern Full-Stack Platform for Project Planning, Task Management,
+  Team Collaboration, and Productivity Analytics.
+</p>
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/Integration_Tests-39%20Passed-success?style=for-the-badge](https://img.shields.io/badge/Integration_Tests-39%20Passed-success?style=for-the-badge)" />   \<img src="[https://img.shields.io/badge/Frontend-React%2018-61DAFB?style=for-the-badge&logo=react&logoColor=black](https://img.shields.io/badge/Frontend-React%2018-61DAFB?style=for-the-badge\&logo=react\&logoColor=black)" />   \<img src="[https://img.shields.io/badge/Backend-Node.js%20%2B%20Express-339933?style=for-the-badge&logo=nodedotjs&logoColor=white](https://img.shields.io/badge/Backend-Node.js%20%2B%20Express-339933?style=for-the-badge\&logo=nodedotjs\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Database-PostgreSQL%2018-4169E1?style=for-the-badge&logo=postgresql&logoColor=white](https://img.shields.io/badge/Database-PostgreSQL%2018-4169E1?style=for-the-badge\&logo=postgresql\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Build-Vite%206-646CFF?style=for-the-badge&logo=vite&logoColor=white](https://img.shields.io/badge/Build-Vite%206-646CFF?style=for-the-badge\&logo=vite\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/License-MIT-purple?style=for-the-badge](https://img.shields.io/badge/License-MIT-purple?style=for-the-badge)" /> \</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/Integration_Tests-39%20Passed-success?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Frontend-React%2018-61DAFB?style=for-the-badge&logo=react&logoColor=black" />
+  <img src="https://img.shields.io/badge/Backend-Node.js%20%2B%20Express-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" />
+  <img src="https://img.shields.io/badge/Database-PostgreSQL%2018-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" />
+  <img src="https://img.shields.io/badge/Build-Vite%206-646CFF?style=for-the-badge&logo=vite&logoColor=white" />
+  <img src="https://img.shields.io/badge/License-MIT-purple?style=for-the-badge" />
+</p>
 
-\<p align="center">   \<strong>Plan Smarter • Manage Better • Achieve More\</strong> \</p>
+<p align="center">
+  <strong>Plan Smarter • Manage Better • Achieve More</strong>
+</p>
 
----
 
 ## 📑 Table of Contents
 
