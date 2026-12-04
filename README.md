@@ -1,4 +1,21 @@
 # Bright Mind Ltd — Smart Task & Project Management System
+&#x20;\<p align="center">   \<img src="docs/images/bright1.png"        alt="Bright Mind Ltd - TaskFlow Smart Task and Project Management System"        width="100%" /> \</p>
+
+\<h1 align="center">Bright Mind Ltd — TaskFlow\</h1>
+
+\<p align="center">
+&#x20; \<strong>Smart Task & Project Management System\</strong>
+\</p>
+
+\<p align="center">   A Modern Full-Stack Platform for Project Planning, Task Management, Team Collaboration and Productivity Analytics. \</p>
+
+\<p align="center">   \<img src="[https://img.shields.io/badge/Build-Passing-brightgreen?style=for-the-badge](https://img.shields.io/badge/Build-Passing-brightgreen?style=for-the-badge)" />   \<img src="[https://img.shields.io/badge/Tests-39%20Passed-success?style=for-the-badge](https://img.shields.io/badge/Tests-39%20Passed-success?style=for-the-badge)" />   \<img src="[https://img.shields.io/badge/React-18-61DAFB?style=for-the-badge&logo=react&logoColor=black](https://img.shields.io/badge/React-18-61DAFB?style=for-the-badge\&logo=react\&logoColor=black)" />   \<img src="[https://img.shields.io/badge/Node.js-24-339933?style=for-the-badge&logo=nodedotjs&logoColor=white](https://img.shields.io/badge/Node.js-24-339933?style=for-the-badge\&logo=nodedotjs\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/PostgreSQL-18-4169E1?style=for-the-badge&logo=postgresql&logoColor=white](https://img.shields.io/badge/PostgreSQL-18-4169E1?style=for-the-badge\&logo=postgresql\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/License-MIT-purple?style=for-the-badge](https://img.shields.io/badge/License-MIT-purple?style=for-the-badge)" /> \</p>
+
+\<p align="center">   \<strong>Plan Smarter • Manage Better • Achieve More\</strong> \</p>
+
+---
+
+
 
 [![Build Status](https://img.shields.io/badge/Build-Passing-brightgreen)]()
 [![Integration Tests](https://img.shields.io/badge/Tests-39%20Passed-success)]()
