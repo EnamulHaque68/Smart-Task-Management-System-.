@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/images/taskflow-banner.png"
+  <img src="docs/images/bright1.png"
        alt="Bright Mind Ltd - TaskFlow"
        width="100%" />
 </p>
